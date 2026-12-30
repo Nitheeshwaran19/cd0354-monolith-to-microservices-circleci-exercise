@@ -13,3 +13,4 @@ jobs:
       - run: echo $MY_VAR
       - run: node --version
       - run: npm install
+      - run: echo "CircleCI Node.js build completed successfully"
